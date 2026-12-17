@@ -25,7 +25,7 @@ public class Job {
         return minimumPercentage;
     }
 
-    public int getMaxBacklog() {
+    public int getMaximumBacklogs() {
         return maxBacklog;
     }
 
